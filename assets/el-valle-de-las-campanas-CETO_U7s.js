@@ -102,7 +102,7 @@ Llamaron a la puerta. Tres golpes, con mucha educación. El relojero dejó las p
 
 —Yo los entretengo —dijo—. Se me da bien. Les hablaré de relojes.`,note:``,advice:``,children:[]},{id:`c8s2`,type:`scene`,title:`La colina`,text:`Salieron al otro lado del valle, entre las zarzas de la colina, cuando ya era de noche. Abajo, la feria parecía una caja de música que alguien se hubiera dejado abierta.
 
-—Podríamos seguir —dijo Tomás—. Hay un tren a las seis. Siempre he querido coger ese tren.
+—Podríamos seguir —dijo Tomás—. Hay un tren a las seis. Siempre he querido subirme a ese tren.
 
 —¿Y por qué no lo has hecho?
 
