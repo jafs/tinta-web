@@ -3,6 +3,10 @@
 What changes in each version, told for those who write with it. The version you are using is at the
 foot of the menu. [Léelo en español](CHANGELOG.md).
 
+## 1.0.1 · December 13, 2026
+
+- If you want to buy the author of Tinta a coffee, you can now use PayPal too.
+
 ## 1.0.0 · December 13, 2026
 
 The first version for everyone.

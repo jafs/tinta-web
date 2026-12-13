@@ -3,6 +3,10 @@
 Aquí puedes leer lo que cambia en cada versión, de forma que puedas saber qué novedades hay. En Tinta, puedes
 ver la versión que tienes en caché del navegador al pie del menú. [Read this in English](CHANGELOG.en.md).
 
+## 1.0.1 · 13 de diciembre de 2026
+
+- Si quieres invitar a un café a quien hace Tinta, ahora también puedes hacerlo con PayPal.
+
 ## 1.0.0 · 13 de diciembre de 2026
 
 La primera versión para todo el mundo.
