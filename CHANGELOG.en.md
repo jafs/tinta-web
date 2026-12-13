@@ -13,4 +13,4 @@ The first version for everyone.
   dashes and how the book comes out.
 - A Help section explains how each part works, and a tour shows it with a sample novel.
 - Export to Word, EPUB, PDF, HTML, Markdown or plain text.
-- From the menu you can report a problem or suggest an idea.
+- From the menu you can report a problem or suggest an idea, by email or on GitHub.

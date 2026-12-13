@@ -14,4 +14,4 @@ La primera versión para todo el mundo.
 - Una sección de Ayuda explica cómo funciona cada parte, y un recorrido la enseña con una novela de
   ejemplo.
 - Exporta a Word, EPUB, PDF, HTML, Markdown o texto.
-- Desde el menú puedes contar un fallo o proponer una idea.
+- Desde el menú puedes contar un fallo o proponer una idea, por correo o en GitHub.
