@@ -7,7 +7,7 @@ foot of the menu. [Léelo en español](CHANGELOG.md).
 
 The first version for everyone.
 
-- Write novels, short stories, story collections, essays, plays and poetry, with the outline, the characters,
+- Write novels, short stories, story collections, essays and poetry, with the outline, the characters,
   the timeline and your ideas next to the text.
 - Tinta speaks Spanish and English. Each work also has its own language, which decides its quotes, its
   dashes and how the book comes out.

@@ -7,7 +7,7 @@ ver la versión que tienes en caché del navegador al pie del menú. [Read this 
 
 La primera versión para todo el mundo.
 
-- Escribe novelas, relatos, libros de relatos, ensayos, teatro y poesía, con el índice, los personajes, la
+- Escribe novelas, relatos, libros de relatos, ensayos y poesía, con el índice, los personajes, la
   cronología y las ideas junto al texto.
 - Tinta habla español e inglés. Cada obra tiene además su propio idioma, que decide sus comillas, sus
   rayas y cómo sale el libro.
